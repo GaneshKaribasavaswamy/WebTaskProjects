@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+*{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+}
+
+body{
+    background:black;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+
+.outer{
+    background:white;
+    width:1000px;
+    height:230px;
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    height:70px;
+}
+
+
+.nav-left{
+    width:400px;
+    display:flex;
+    justify-content:space-evenly;
+}
+
+.nav-left a{
+    text-decoration:none;
+}
+
+
+.search-box{
+    width:400px;
+    display:flex;
+    justify-content:space-evenly;
+}
+
+.search-box input{
+    width:250px;
+    height:35px;
+    border-radius:6px;
+    
+}
+
+.search-box button{
+    width:90px;
+    height:35px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+
+.nav1{
+    background:#3c3f44;
+}
+
+.nav1 a{
+    color:white;
+}
+
+.nav1 button{
+    background:#6c757d;
+    color:white;
+    border:none;
+}
+
+.nav2{
+    background:#5a8dee;
+}
+
+.nav2 a{
+    color:white;
+}
+
+.nav2 button{
+    background:#3b6fd8;
+    color:white;
+    border:none;
+}
+
+.nav3{
+    background:#f8f9fa;
+}
+
+.nav3 a{
+    color:#333;
+}
+
+.nav3 input{
+    border:1px solid #ccc;
+}
+
+.nav3 button{
+    border:1px solid #ccc;
+    background:white;
+}
+</style>
+</head>
+<body>
+    <div class="outer">
+
+    <div class="navbar nav1">
+        <div class="nav-left">
+            <a href="#">Brand</a>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Products</a>
+        </div>
+        <div class="search-box">
+            <input type="text" >
+            <button>Search</button>
+        </div>
+    </div>
+
+    <div class="navbar nav2">
+        <div class="nav-left">
+            <a href="#">Brand</a>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Products</a>
+        </div>
+        <div class="search-box">
+            <input type="text" >
+            <button>Search</button>
+        </div>
+    </div>
+
+    <div class="navbar nav3">
+        <div class="nav-left">
+            <a href="#">Brand</a>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Products</a>
+        </div>
+        <div class="search-box">
+            <input type="text">
+            <button>Search</button>
+        </div>
+    </div>
+
+</div>
+    
+</body>
+</html>
